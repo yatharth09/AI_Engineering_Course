@@ -8,6 +8,13 @@ openai = "*"
 dotenv = "*"
 transformers = "*"
 torch = "*"
+sentence-transformers = "*"
+pypdf = "*"
+langchain = "*"
+langchain-text-splitters = "*"
+tiktoken = "*"
+langchain-huggingface = "*"
+langchain-chroma = "*"
 
 [dev-packages]
 
